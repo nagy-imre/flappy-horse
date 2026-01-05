@@ -2,26 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
   <title>Flappy Horse</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div id="wrap">
-    <canvas id="game"></canvas>
-    <div id="hud">
-      <div class="pill"><span>Score:</span> <strong id="score">0</strong></div>
-      <div class="pill"><span>Best:</span> <strong id="best">0</strong></div>
-      <button id="muteBtn" class="pill btn">🔊</button>
-    </div>
-    <div id="overlay" class="show">
-      <div class="card">
-        <h1>🐴 Flappy Horse</h1>
-        <p class="sub">Tap / Click / Space to jump</p>
-        <button id="playBtn" class="primary">Play</button>
-      </div>
+  <canvas id="game"></canvas>
+
+  <div id="overlay">
+    <div class="card">
+      <h1>Flappy Horse</h1>
+      <p>Tap / Click / Space to jump</p>
+      <button id="playBtn">Play</button>
     </div>
   </div>
+
   <script src="game.js"></script>
 </body>
 </html>
