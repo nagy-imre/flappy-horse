@@ -1,0 +1,1 @@
+alert('Flappy Horse game JS loaded – replace with full game.js if needed');
